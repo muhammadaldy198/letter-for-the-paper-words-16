@@ -12,7 +12,7 @@ if str(HERE) not in sys.path:
 from main import ENTRY_TEXT as shipped
 
 FINAL_TEXT = (
-    "Maya, I keep thinking of you at the bus shelter in the rain, phone held inside your sleeve, photographing your twelve words so you would not lose them. I photographed mine the same wet way, love, and found the glare had eaten two words when I needed them. You were not silly for wanting a copy. You were scared of losing the only key. Now I write the words on paper and keep that paper in a drawer, no photo, no notes app. Write yours on paper tonight, love, and put the phone away."
+    "Maya, I keep thinking of you at the bus shelter in the rain, sleeve pulled over your hand so the screen would not wet, photographing your twelve words just in case. I photographed mine the same wet way, love, and found the glare had eaten two words when I needed them back. You were not silly for wanting a copy. You were scared of losing the only key. The words live on paper now, in ink, in my kitchen drawer beside the passports. Write yours on paper tonight, Maya. Phone can go back in your pocket."
 )
 
 BANNED = [
@@ -35,11 +35,11 @@ def verify_final() -> None:
 
 def verify_lesson() -> None:
     assert "at the bus shelter in the rain" in shipped
-    assert "photographing your twelve words so you would not lose them" in shipped
-    assert "eaten two words when I needed them" in shipped
+    assert "photographing your twelve words just in case" in shipped
+    assert "eaten two words when I needed them back" in shipped
     assert "You were not silly for wanting a copy" in shipped
-    assert "Now I write the words on paper and keep that paper in a drawer" in shipped
-    assert "no photo, no notes app" in shipped
+    assert "The words live on paper now, in ink" in shipped
+    assert "beside the passports" in shipped
 
 
 def verify_run() -> None:
